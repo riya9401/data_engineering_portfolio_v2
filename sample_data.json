@@ -1,0 +1,150 @@
+{
+  "count": 2,
+  "products": [
+    {
+      "source_page": "printer_finder",
+      "name": "Lexmark E360dn",
+      "price": null,
+      "product_url": "https://www.lexmark.com/en_gb/printers/printer/4615/Lexmark-E360dn",
+      "specs": {
+        "General Specs": {
+          "Part no.": "8049342",
+          "Print Technology": "Black & White Laser Printer",
+          "Workgroup Size": "Small Workgroup",
+          "Display": "2-line 128 x 32 pixel backlit LCD gray scale display",
+          "Media Sizes Supported": "Oficio, 7 3/4 Envelope, A6 Card, 9 Envelope, JIS-B5, A4, Legal, A5, Letter, B5 Envelope, Statement, C5 Envelope, Executive, Universal, DL Envelope, Folio, 10 Envelope",
+          "Standard Ports": "USB 2.0 Specification Hi-Speed Certified (Type B), Centronics IEEE 1284 Bidirectional Parallel, Fast Ethernet",
+          "Size (mm - H x W x D)": "260 x 406 x 370 mm",
+          "Weight, (lb.)": "30.43 lbs.",
+          "Weight": "13.83 kg",
+          "Packaged Size (in. - H x W x D)": "14.0 x 18.1 x 16.5 in.",
+          "Packaged Size (mm - H x W x D)": "355 x 460 x 420 mm",
+          "Packaged Weight, lb.": "34.5 lbs.",
+          "Packaged Weight, kg": "15.7 kg",
+          "Paper Handling Standard": "50-Sheet Multipurpose Feeder, 150-Sheet Output Bin, Integrated Duplex, 250-Sheet Input Tray, Single Sheet Exit",
+          "Paper Handling Optional": "550-Sheet Drawer, 250-Sheet Drawer, Only one drawer may be installed at a time"
+        },
+        "Printing": {
+          "Print Speed": "Up to:Black: 38 ppm (A4)",
+          "Print Speed Duplex": "Up to:Black: 18 spm (A4)",
+          "Time to First Page": "As fast as:Black: 6.5 seconds",
+          "Print Resolution": "Black: 1200 x 1200 dpi, 2400 IQ (2400 x 600 dpi), 600 x 600 dpi, 1200 IQ (1200 x 600 dpi)",
+          "Duplex": "2-sided:Integrated Duplex",
+          "Printable Area": "0.158 inches of the top, bottom, right and left edges (within)metric: 4 mm of the top, bottom, right and left edges (within)"
+        },
+        "Paper Handling": {
+          "Media Types Supported": "Paper Labels, Card Stock, Plain Paper, Transparencies, Envelopes, Refer to the Card Stock & Label Guide.",
+          "Finishing Option": "No",
+          "Number of Paper Inputs": "Standard: 2Maximum: 3",
+          "Paper Input Capacity": "Standard: 300 pages 75 gsm bondMaximum: 850 pages 75 gsm bond300 pages 75 gsm bond",
+          "Paper Output Capacity": "Up to:Standard: 150 pages 75 gsm bondMaximum: 150 pages 75 gsm bond",
+          "Paper Weight Range Supported": "lb.:60 - 90 gsm (Standard Tray)16 - 24 lbs. (Standard Tray)",
+          "Recommended Monthly Page Volume": "740 - 6000 Pages1",
+          "Maximum Monthly Duty Cycle": "Up to:80000 pages per month2"
+        },
+        "Cartridges & Imaging": {
+          "Supplies Yield": "3,5003-page Toner Cartridge3, 9,0003-page High Yield Toner Cartridge3",
+          "Cartridge(s) Shipping with Product": "2,300*-page Return Programme Toner Cartridge"
+        },
+        "Hardware": {
+          "Processor": "400 MHz",
+          "Memory": "standard: 32 MBmaximum: 288 MB",
+          "Printer Languages": "Standard:PCL 5e Emulation, PCL 6 Emulation, Personal Printer Data Stream (PPDS), PostScript 3 Emulation",
+          "Fonts and Symbol Sets": "2 PCL bitmap fonts, OCR-A, OCR-B scalable PCL 5e fonts, For more information, refer to the Technical Reference., 89 scalable PostScript fonts, 84 scalable PCL fonts, 3 of 9 scalable PCL 5e fonts in Narrow, Regular and Wide, 5 PPDS bitmap fonts, 39 scalable PPDS fonts"
+        },
+        "Connectivity": {
+          "Ethernet Network": "Yes",
+          "Network Protocol Support": "TCP/IP IPv6, TCP/IP IPv4, AppleTalk™, TCP, UDP",
+          "Network Printing Methods": "LPR/LPD, Direct IP (Port 9100), HTTP, IPP 1.1 (Internet Printing Protocol), FTP, TFTP, Enhanced IP (Port 9400)",
+          "Network Management Protocols": "DHCP, APIPA (AutoIP), mDNS, IGMP, Bonjour, WINS, DDNS, SNMPv2c, Telnet, NTP, ICMP, HTTP, DNS, ARP, Finger",
+          "Optional Network Ports": "External MarkNet™ N7020e Gigabit Ethernet, Lexmark N4050e 802.11g Wireless Print Server (Print Only)"
+        },
+        "Supported Operating Systems": {
+          "Microsoft Windows Operating Systems Supported": "Windows Server 2008 x64, Windows 8.1, Windows 8, Windows Server 2008, Windows Server 2008 R2, Windows 8 x64, Windows 7 x64, Windows Server 2012, Windows RT 8.1, Windows XP x64, Windows Server 2003 x64, Windows RT, Windows Server 2003, Windows Server 2012 R2, Windows XP, Windows 8.1 x64, Windows Vista x64, Windows 2000, Windows Vista, Windows 7",
+          "Apple Operating Systems Supported": "Apple Mac OS 9.2, Apple Mac OS X (10.2 or later)",
+          "Linux Operating Systems Supported": "Red Flag Linux Desktop 5.0, 6.0, Ubuntu 7.10, Linspire Linux 6.0, Ubuntu 8.10, 9.04, Debian GNU/Linux 4.0, Debian GNU/Linux 5.0, SUSE Linux Enterprise Desktop 10, SUSE Linux Enterprise Desktop 11, openSUSE 10.2, 10.3, 11.0, 11.1, SUSE Linux Enterprise Server 8.0, 9.0, 10, 11, Ubuntu 8.04 LTS, Red Hat Enterprise Linux WS 3.0, 4.0, 5.0, Linpus Linux Desktop 9.2, 9.3",
+          "Citrix MetaFrame": "Microsoft Windows Server 2003 x64 running Terminal Services with Citrix Presentation Server 4.0 x64, 4.5 x64, Microsoft Windows 2000 Server running Terminal Services with Citrix Presentation Server 3.0, 4.0, Microsoft Windows Server 2003 running Terminal Services with Citrix Presentation Server 3.0, 4.0, 4.5",
+          "Novell Operating Systems Supported": "Novell NetWare 5.x, 6.x with iPrint or Novell Distributed Print Services (NDPS), Novell® Open Enterprise Server for Netware with NDS, iPrint or Novell Distributed Print Services (NDPS)",
+          "UNIX Operating Systems Supported": "Sun Solaris SPARC 8, 9, 10, IBM AIX 5.2, 5.3, 6.1, Sun Solaris x86 10, HP-UX 11.11, 11.23, 11.31",
+          "Other Operating Systems Supported": "IBM iSeries or IBM AS/400® Systems with TCP/IP with OS/400® V3R1 or later using OS/400 Host Print Transform, Virtually any platform supporting TCP/IP"
+        },
+        "Electrical & Operation": {
+          "ENERGY STAR": "Yes",
+          "ENERGY STAR Typical Electricity Consumption": "TEC:3.03 kilowatt-hours per week",
+          "Noise Level": "Operating:inaudible dBA (Idle)53 dBA (Print)",
+          "Duplex Print Noise Level": "Operating:52 dBA",
+          "Average Power": "500 watts (Printing)",
+          "Average Power in Standby with Power Saver On / Average Power in Standby with Power Saver Off": "11 watts12 watts",
+          "Specified Operating Environment": "Temperature: 16 to 32°C (60 to 90°F)Altitude: 0 - 2,500 Metres (8,200 Feet)Humidity: 8 to 80% Relative Humidity for Temperatures less than 25.5°C",
+          "Product Certifications": "ENERGY STAR, FCC Class B, UL 60950-1 3rd Edition, U.S. FDA, IEC 320-1, CSA, ICES Class B, CE Class B, CB IEC 60950-1, IEC 60825-1, GS (TÜV), SEMKO, UL AR, CS,  TÜV Rh, N Mark, ACA C-tick Class B, CCC Class B, BSMI Class B, MIC, EK Mark, PSB",
+          "UNSPSC Code": "43212105",
+          "Country of Origin": "China (PRC), Mexico"
+        },
+        "Warranties": {
+          "Product Guarantee": "3 Year on-site repair, next business day response time"
+        }
+      }
+    },
+    {
+      "source_page": "printer_finder",
+      "name": "Lexmark Forms Printer 2491",
+      "price": null,
+      "product_url": "https://www.lexmark.com/en_gb/printers/printer/3454/Lexmark-Forms-Printer-2491",
+      "specs": {
+        "General Specs": {
+          "Part no.": "12T0614",
+          "Print Technology": "24-Pin Dot Matrix",
+          "Media Sizes Supported": "Single-part or multi-part cut forms (420 mm maximum page width, 76 mm minimum page width, 559 mm maximum page length, 76 mm minimum page length), Single-part or multi-part continuous forms(406 mm maximum page width, 76 mm minimum page width, 559 mm maximum page length, 76 mm minimum page length), Wide sheet fed paper (364 mm maximum page width, 105 mm minimum page width, 559 mm maximum page length, 139 mm minimum page length)",
+          "Standard Ports": "USB Compatible with USB 2.0 Specification, Centronics IEEE 1284 Bidirectional Parallel",
+          "Size (in. - H x W x D)": "7.7 x 24.9 x 11.4 in.",
+          "Size (mm - H x W x D)": "195 x 634 x 290 mm",
+          "Weight, (lb.)": "21.6 lbs.",
+          "Weight": "9.8 kg",
+          "Packaged Size (in. - H x W x D)": "12.8 x 29.6 x 16.1 in.",
+          "Packaged Size (mm - H x W x D)": "325 x 751 x 408 mm",
+          "Packaged Weight, lb.": "27.1 lbs.",
+          "Packaged Weight, kg": "12.3 kg",
+          "Paper Handling Standard": "Front Tractor Feeder",
+          "Paper Handling Optional": "Automatic Sheet Feeder (wide), Tractor 2 (wide)"
+        },
+        "Printing": {
+          "Resolution": "360 x 360 dots per inch",
+          "Maximum Print Line (\") / Maximum Print Line": "13.6 inchesmm: 345.4 mm",
+          "Mean Time Between Failures": "MTBF:12,500 POH @ 25% duty cycle"
+        },
+        "Paper Handling": {
+          "Media Types Supported": "Multi-part forms - Up to 1+3 parts (up to 0.014\" or 0.36 mm paper thickness), Single-part forms - 16 to 24 lbs, 60 to 90 gsm (0.0045\" or 0.11 mm paper thickness), Forms or Paper - 16 to 24 lbs, 60 to 90 gsm (0.0045\" or 0.11mm maximum paper thickness)"
+        },
+        "Cartridges & Imaging": {
+          "Supplies Yield": "Optional 8 million characters (draft mode at 10 cpi)- Re-Inking Ribbon, Standard 4 million characters (draft mode at 10 cpi) - Re-Inking Ribbon"
+        },
+        "Hardware": {
+          "Memory": "79.5 (Receive Buffer) KB",
+          "Printer Languages": "Standard:Personal Printer Data Stream (PPDS), Epson Emulation",
+          "Text Fonts": "Fast Draft, Draft, Courier, Gothic, Orator, Presentor, Prestige, Script, 10, 12, 15, 17.1, 20, 24 cpi",
+          "Bar Codes": "Code 3 of 9, EAN-13, Interleaved 2 of 5, US Postal (POSTNET 5-digit ZIP Code), Code 128, UPC-A, EAN-8"
+        },
+        "Connectivity": {
+          "Optional Local Ports": "Internal RS-232C serial",
+          "Optional Network Ports": "External MarkNet™ N7020e Gigabit Ethernet, External MarkNet™ N7002e Fast Ethernet (parallel), Lexmark N4000e Fast Ethernet (Print Only), External MarkNet™ N7000e Fast Ethernet (USB), Lexmark N4050e 802.11g Wireless Print Server (Print Only)"
+        },
+        "Supported Operating Systems": {
+          "Microsoft Windows Operating Systems Supported": "Windows 2000, Windows NT (4.00/4.00 Server), Windows Vista, Windows 98 2nd Edition, Windows Me, Windows Server 2003, Windows XP, Windows 7, Windows Vista x64",
+          "Linux Operating Systems Supported": "Red Hat Linux 7.2, 7.3, 8.0, SUSE Linux 7.2, 7.3, 8.0"
+        },
+        "Electrical & Operation": {
+          "Noise Level": "Operating:53 dBA (Print)",
+          "Average Power": "38 watts (Printing)",
+          "Average Power in Standby": "7 watts",
+          "Specified Operating Environment": "Temperature: 10 to 40°C (50 to 104°F)Humidity: 8 to 90% Relative Humidity",
+          "Product Certifications": "Energy Star, UL 60950-1, CSA, FCC Class B, CB IEC 60950-1, SEMKO, GS (TÜV), CE Class B, SMA C-Tick",
+          "UNSPSC Code": "43212102",
+          "Country of Origin": "Singapore"
+        },
+        "Warranties": {
+          "Product Guarantee": "One year on site repair, next business day response time."
+        }
+      }
+    }
+  ]
+}
